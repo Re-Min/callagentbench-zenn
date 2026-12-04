@@ -3,7 +3,7 @@ title: "2026年 AI電話受付44社 価格ベンチマーク白書"
 emoji: "📊"
 type: "tech"
 topics: ["ai", "voiceai", "benchmark", "saas", "pricing"]
-published: false
+published: true
 ---
 
 :::message

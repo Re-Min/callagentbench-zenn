@@ -3,7 +3,7 @@ title: "AI電話の同時通話上限＆2倍バースト課金監査【2026】"
 emoji: "🚦"
 type: "tech"
 topics: ["ai", "voiceai", "architecture", "telephony", "saas"]
-published: false
+published: true
 ---
 
 :::message

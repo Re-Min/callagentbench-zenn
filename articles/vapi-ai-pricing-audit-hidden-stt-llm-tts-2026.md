@@ -3,7 +3,7 @@ title: "Vapi AI料金監査【2026・実質$0.13〜$0.22/分】"
 emoji: "🧮"
 type: "tech"
 topics: ["ai", "vapi", "voiceai", "api", "llm"]
-published: false
+published: true
 ---
 
 :::message

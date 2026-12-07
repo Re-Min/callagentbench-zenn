@@ -3,7 +3,7 @@ title: "ElevenLabs Reception対DIY電話AI料金比較"
 emoji: "🎧"
 type: "tech"
 topics: ["ai", "elevenlabs", "twilio", "saas", "voiceai"]
-published: false
+published: true
 ---
 
 :::message

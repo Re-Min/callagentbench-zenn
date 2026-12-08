@@ -82,5 +82,5 @@ Starter（€34）とEssential（€39）は1席から契約可能で、全プ�
 ## 完全版と無料シミュレーターはこちら
 
 - **全セクション＋インタラクティブ計算機（完全版）**: [CloudTalk AI音声エージェント料金完全監査（2026）：月100〜1,500件の実額、3大昇格分岐点、Ringover・IONOS比較](https://callagentbench.com/ja/guides/cloudtalk-ai-voice-agents-pricing-audit-pbx-minute-packs-2026)
-- **AI電話44製品の月額実額を一括比較**: [CallAgentBench 実質コスト計算機](https://callagentbench.com/ja/calculator)
-- **一次出典・公式料金表リンク一覧**: 完全版ページ末尾の「Primary Sources」に全件掲載
+- **MITオープンソース設計図（n8n・Git CLI・自動テスト12選・HMAC検証）**: [CallAgentBench OSS設計図集](https://callagentbench.com/ja/blueprints)
+- **AI電話44社 料金シミュレーター＆無料MCPサーバー**: [実質コスト計算機](https://callagentbench.com/ja/calculator) ／ [MCP設定ページ](https://callagentbench.com/ja/mcp)

@@ -81,5 +81,5 @@ Sophiie AIは豪・NZ・英の設備工事向けオールインワンOSとして
 ## 完全版と無料シミュレーターはこちら
 
 - **全セクション＋インタラクティブ計算機（完全版）**: [Sophiie AI・設備工事/HVAC向けAI電話受付完全監査（2026）：ServiceM8・ServiceTitan連携と夜間緊急修理ROI](https://callagentbench.com/ja/guides/sophiie-ai-hvac-tradies-pricing-audit-servicetitan-servicem8-2026)
-- **AI電話44製品の月額実額を一括比較**: [CallAgentBench 実質コスト計算機](https://callagentbench.com/ja/calculator)
-- **一次出典・公式料金表リンク一覧**: 完全版ページ末尾の「Primary Sources」に全件掲載
+- **MITオープンソース設計図（n8n・Git CLI・自動テスト12選・HMAC検証）**: [CallAgentBench OSS設計図集](https://callagentbench.com/ja/blueprints)
+- **AI電話44社 料金シミュレーター＆無料MCPサーバー**: [実質コスト計算機](https://callagentbench.com/ja/calculator) ／ [MCP設定ページ](https://callagentbench.com/ja/mcp)

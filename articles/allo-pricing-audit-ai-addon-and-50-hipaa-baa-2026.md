@@ -90,5 +90,5 @@ Alloの公式サイトを開くと最初に目に入るのは「$32/ユーザー
 ## 完全版と無料シミュレーターはこちら
 
 - **全セクション＋インタラクティブ計算機（完全版）**: [Allo 料金徹底監査（2026）：基本$32がAI付で$64になる仕組みと全席一括$50 HIPAA BAAの実力](https://callagentbench.com/ja/guides/allo-pricing-audit-ai-addon-and-50-hipaa-baa-2026)
-- **AI電話44製品の月額実額を一括比較**: [CallAgentBench 実質コスト計算機](https://callagentbench.com/ja/calculator)
-- **一次出典・公式料金表リンク一覧**: 完全版ページ末尾の「Primary Sources」に全件掲載
+- **MITオープンソース設計図（n8n・Git CLI・自動テスト12選・HMAC検証）**: [CallAgentBench OSS設計図集](https://callagentbench.com/ja/blueprints)
+- **AI電話44社 料金シミュレーター＆無料MCPサーバー**: [実質コスト計算機](https://callagentbench.com/ja/calculator) ／ [MCP設定ページ](https://callagentbench.com/ja/mcp)

@@ -81,5 +81,5 @@ published: false
 ## 完全版と無料シミュレーターはこちら
 
 - **全セクション＋インタラクティブ計算機（完全版）**: [月額$50以内 vs $100以内のおすすめAI電話受付（2026）：格安$29プランの罠と実額ランキング](https://callagentbench.com/ja/guides/best-ai-receptionist-under-50-and-100-per-month-2026)
-- **AI電話44製品の月額実額を一括比較**: [CallAgentBench 実質コスト計算機](https://callagentbench.com/ja/calculator)
-- **一次出典・公式料金表リンク一覧**: 完全版ページ末尾の「Primary Sources」に全件掲載
+- **MITオープンソース設計図（n8n・Git CLI・自動テスト12選・HMAC検証）**: [CallAgentBench OSS設計図集](https://callagentbench.com/ja/blueprints)
+- **AI電話44社 料金シミュレーター＆無料MCPサーバー**: [実質コスト計算機](https://callagentbench.com/ja/calculator) ／ [MCP設定ページ](https://callagentbench.com/ja/mcp)

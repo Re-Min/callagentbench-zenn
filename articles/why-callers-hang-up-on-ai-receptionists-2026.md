@@ -3,7 +3,7 @@ title: "AI電話で客が切る5大原因と4コール溢れ呼防止法【2026�
 emoji: "📈"
 type: "tech"
 topics: ["ai", "voiceai", "saas", "automation", "dx"]
-published: false
+published: true
 ---
 
 :::message
